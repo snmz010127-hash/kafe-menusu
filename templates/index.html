@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kafe Menüsü</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- BAŞLIK -->
+    <header>
+        <h1>☕ Kafe Menümüz</h1>
+        <p>Taze kahve, güzel sohbet</p>
+    </header>
+
+
+    <!-- KATEGORİ BUTONLARI -->
+    <nav class="kategori-menu">
+
+        <a href="#sicak">☕ Sıcak</a>
+
+        <a href="#soguk-kahve">🧊 Soğuk Kahve</a>
+
+        <a href="#icecek">🥤 İçecekler</a>
+
+        <a href="#tatli">🍰 Tatlılar</a>
+
+    </nav>
+
+
+    <main class="menu">
+
+
+        <!-- SICAK KAHVELER -->
+        <section class="kategori" id="sicak">
+
+            <h2>☕ Sıcak Kahveler</h2>
+
+
+            <!-- TÜRK KAHVESİ -->
+            <div class="urun">
+
+                <img
+                    src="{{ url_for('static', filename='images/turk-kahvesi.jpg.webp') }}"
+                    alt="Türk Kahvesi"
+                >
+
+                <div>
+                    <h3>Türk Kahvesi</h3>
+                    <span class="fiyat">70 TL</span>
+                </div>
+
+            </div>
+
+
+            <!-- ESPRESSO -->
+            <div class="urun">
+
+                <h3>Espresso</h3>
+
+                <span class="fiyat">80 TL</span>
+
+            </div>
+
+
+            <!-- AMERICANO -->
+            <div class="urun">
+
+                <h3>Americano</h3>
+
+                <span class="fiyat">90 TL</span>
+
+            </div>
+
+
+            <!-- LATTE -->
+            <div class="urun">
+
+                <h3>Latte</h3>
+
+                <span class="fiyat">100 TL</span>
+
+            </div>
+
+
+            <!-- CAPPUCCINO -->
+            <div class="urun">
+
+                <h3>Cappuccino</h3>
+
+                <span class="fiyat">100 TL</span>
+
+            </div>
+
+
+            <!-- MOCHA -->
+            <div class="urun">
+
+                <h3>Mocha</h3>
+
+                <span class="fiyat">110 TL</span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SOĞUK KAHVELER -->
+        <section class="kategori" id="soguk-kahve">
+
+            <h2>🧊 Soğuk Kahveler</h2>
+
+
+            <div class="urun">
+
+                <h3>Ice Americano</h3>
+
+                <span class="fiyat">95 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Ice Latte</h3>
+
+                <span class="fiyat">105 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Ice Mocha</h3>
+
+                <span class="fiyat">115 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Cold Brew</h3>
+
+                <span class="fiyat">110 TL</span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SOĞUK İÇECEKLER -->
+        <section class="kategori" id="icecek">
+
+            <h2>🥤 Soğuk İçecekler</h2>
+
+
+            <div class="urun">
+
+                <h3>Cola</h3>
+
+                <span class="fiyat">60 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Fanta</h3>
+
+                <span class="fiyat">60 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Sprite</h3>
+
+                <span class="fiyat">60 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Ice Tea</h3>
+
+                <span class="fiyat">60 TL</span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- TATLILAR -->
+        <section class="kategori" id="tatli">
+
+            <h2>🍰 Tatlılar</h2>
+
+
+            <div class="urun">
+
+                <h3>Cheesecake</h3>
+
+                <span class="fiyat">130 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Brownie</h3>
+
+                <span class="fiyat">120 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>San Sebastian</h3>
+
+                <span class="fiyat">140 TL</span>
+
+            </div>
+
+
+            <div class="urun">
+
+                <h3>Magnolia</h3>
+
+                <span class="fiyat">120 TL</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ALT BİLGİ -->
+    <footer>
+
+        <p>Afiyet olsun ☕</p>
+
+    </footer>
+
+
+</body>
+</html>

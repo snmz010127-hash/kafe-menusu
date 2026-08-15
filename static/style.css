@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #3e2723;
+}
+
+header {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+/* KATEGORİ BUTONLARI */
+
+.kategori-menu {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 15px 10px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.kategori-menu a {
+    text-decoration: none;
+    color: #3e2723;
+
+    background-color: #f5f1e8;
+
+    padding: 10px 16px;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.kategori-menu a:hover {
+    background-color: #3e2723;
+    color: white;
+}
+
+
+/* MENÜ */
+
+.menu {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.kategori {
+    margin-bottom: 50px;
+    scroll-margin-top: 80px;
+}
+
+.kategori h2 {
+    font-size: 28px;
+
+    border-bottom: 2px solid #8d6e63;
+
+    padding-bottom: 10px;
+
+    margin-bottom: 15px;
+}
+
+
+/* ÜRÜNLER */
+
+.urun {
+    background-color: white;
+
+    margin: 12px 0;
+
+    padding: 18px 20px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.urun:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.urun h3 {
+    font-size: 20px;
+}
+
+.fiyat {
+    font-weight: bold;
+
+    font-size: 18px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #3e2723;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
+
+
+/* TELEFON */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    .kategori-menu {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .kategori-menu a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .menu {
+        padding: 0 12px;
+    }
+
+    .kategori h2 {
+        font-size: 24px;
+    }
+
+    .urun {
+        padding: 15px;
+    }
+
+    .urun h3 {
+        font-size: 17px;
+    }
+
+    .fiyat {
+        font-size: 16px;
+    }
+}
